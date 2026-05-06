@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Job Application</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=Domine:wght@400..700&family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./styles.css" />
+		<style>
+			.fs {
+				font-size: 14px;
+			}
+			.danger {
+				color: red;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<nav class="nav">
+				<a href="../../index.html">
+					<div class="text-logo">
+						<span id="logo"></span>
+						<span>someday.</span>
+					</div>
+				</a>
+				<p>Careers Someday</p>
+			</nav>
+			<div class="my-exp-box">
+				<div class="header">
+					<h2>My Experience</h2>
+				</div>
+				<form action="">
+					<div class="exp-box">
+						<div class="exp">
+							<label for="exp-txtarea"><h3>Work Experience</h3></label>
+							<textarea name="exp-txtarea" id="exp-txtarea"></textarea>
+						</div>
+					</div>
+					<div class="edu-box">
+						<div class="edu">
+							<label for="edu-txtarea"><h3>Education</h3> </label>
+							<textarea name="edu-txtarea" id="edu-txtarea"></textarea>
+						</div>
+					</div>
+					<div class="cert-box">
+						<div class="cert">
+							<label for="cert-txtarea"><h3>Certifications</h3> </label>
+							<textarea name="cert-txtarea" id="cert-txtarea"></textarea>
+						</div>
+					</div>
+					<div class="resume-box">
+						<div class="resume">
+							<label for="resume-txtarea"><h3>Resume/CV</h3></label>
+							<input type="file" name="resume-txtarea" id="resume-txtarea" />
+						</div>
+					</div>
+					<div class="social-box">
+						<h3>Social Network URLs</h3>
+						<div class="socials">
+							<div class="social">
+								<label for="linkedin-txt" class="fs">LinkedIn </label>
+								<input type="text" name="linkedin-txt" id="linkedin-txt" />
+							</div>
+							<div class="social">
+								<label for="github-txt" class="fs">GitHub </label>
+								<input type="text" name="github-txt" id="github-txt" />
+							</div>
+							<div class="social">
+								<label for="website-txt" class="fs">Website </label>
+								<input type="text" name="website-txt" id="website-txt" />
+							</div>
+						</div>
+					</div>
+				</form>
+				<div class="table-box">
+					<table style="border-collapse: collapse; text-align: center">
+						<thead>
+							<tr>
+								<th colspan="4">Total applicants from each hemisphere</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<th>Northern</th>
+								<th>Southern</th>
+								<th>Eastern</th>
+								<th>Western</th>
+							</tr>
+							<tr>
+								<td>1000</td>
+								<td>500</td>
+								<td>1500</td>
+								<td>700</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+			<footer class="fs">
+				<p>
+					<a href="https://github.com/RichardRiv" target="_blank">Follow Me!</a>
+				</p>
+				<a href="../submitted/index.html">
+					<button class="submit">Submit</button>
+				</a>
+			</footer>
+		</div>
+	</body>
+</html>

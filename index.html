@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Job Application</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=Domine:wght@400..700&family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./styles.css" />
+		<style>
+			.fs {
+				font-size: 14px;
+			}
+			.danger {
+				color: red;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<nav class="nav">
+				<a href="">
+					<div class="text-logo">
+						<span id="logo"></span>
+						<span>someday.</span>
+					</div>
+				</a>
+				<p>Careers Someday</p>
+			</nav>
+			<div class="info-box">
+				<div class="info-header">
+					<h2>My Information</h2>
+				</div>
+				<form action="">
+					<div class="stats-box">
+						<div class="stats-one">
+							<label for="stats-one" class="fs"
+								>How Did You Hear About Us? <span class="danger">*</span></label
+							>
+							<select name="stats-one" id="stats-one">
+								<option value="">Please select an option below</option>
+								<option value="linkedIn">LinkedIn</option>
+								<option value="indeed">Indeed</option>
+								<option value="glassDoor">GlassDoor</option>
+								<option value="ad">Ad</option>
+								<option value="friend">Friend</option>
+								<option value="family">Family</option>
+							</select>
+						</div>
+						<div class="stats-two">
+							<label for="yes" class="fs"
+								>Have you previously worked for or are you currently working of
+								Someday as an employee or contractor?
+								<span class="danger">*</span></label
+							>
+							<div class="yes-no-radio">
+								<div class="yes-radio">
+									<input type="radio" name="yes" id="yes" value="yes" />
+									<label for="yes">Yes</label>
+								</div>
+								<div class="no-radio">
+									<input type="radio" name="no" id="no" value="no" />
+									<label for="no">No</label>
+								</div>
+							</div>
+						</div>
+						<div class="stats-three">
+							<label for="stats-three" class="fs"
+								>Hemisphere <span class="danger">*</span></label
+							>
+							<select name="stats-three" id="stats-three">
+								<option value="">Please select an option below</option>
+								<option value="nothern">Nothern</option>
+								<option value="southern">Southern</option>
+								<option value="eastern">Eastern</option>
+								<option value="western">Western</option>
+							</select>
+						</div>
+					</div>
+					<div class="name-box">
+						<h3>Legal Name</h3>
+						<div class="names">
+							<div class="fname">
+								<label for="fname" class="fs"
+									>First Name <span class="danger">*</span></label
+								>
+								<input type="text" name="fname" id="fname" />
+							</div>
+							<div class="mname">
+								<label for="mname" class="fs">Middle Name</label>
+								<input type="text" name="mname" id="mname" />
+							</div>
+							<div class="lname">
+								<label for="lname" class="fs"
+									>Last Name <span class="danger">*</span></label
+								>
+								<input type="text" name="lname" id="lname" />
+							</div>
+						</div>
+					</div>
+					<div class="address-box">
+						<h3>Address</h3>
+						<div class="address">
+							<div class="address-line">
+								<label class="fs" for="address-line">Address Line 1</label>
+								<input type="text" name="address-line" id="address-line" />
+							</div>
+							<div class="city-line">
+								<label class="fs" for="city-line"
+									>City <span class="danger">*</span></label
+								>
+								<input type="text" name="city-line" id="city-line" />
+							</div>
+							<div class="state-line">
+								<label class="fs" for="state-line"
+									>State <span class="danger">*</span></label
+								>
+								<select name="state-line" id="state-line">
+									<option value="">Please select an option below</option>
+									<option value="ny">New York</option>
+									<option value="nj">New Jersey</option>
+									<option value="other">Other</option>
+								</select>
+							</div>
+						</div>
+					</div>
+				</form>
+			</div>
+			<footer class="fs">
+				<p>
+					<a href="https://github.com/RichardRiv" target="_blank">Follow Me!</a>
+				</p>
+				<a href="./pages/experience/index.html">
+					<button class="cont">Continue</button>
+				</a>
+			</footer>
+		</div>
+	</body>
+</html>
