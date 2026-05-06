@@ -1,8 +1,9 @@
 # Per Scholas SBA 307 - HTML and CSS
 
+(05/04 - 05/06)
 Skill Based Assessment.
 
-## Description
+## Requirements
 
 Create a website utilizing the following html/css requirements:
 
@@ -24,3 +25,11 @@ Create a website utilizing the following html/css requirements:
 - Colors that complement each other
 - Flexbox and/or Bootstrap
 - 2 CSS Animations
+
+## Description
+
+A job application form that is similar to Workday but with a mix of Pokemon vibes.
+
+## Author
+
+**[Richard](https://github.com/RichardRiv)**
